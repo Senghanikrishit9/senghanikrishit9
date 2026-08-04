@@ -4,7 +4,7 @@ I'm a **Full Stack Developer** passionate about building scalable web applicatio
 
 ## 🚀 About Me
 
-- 🎓 **Diploma in Computer Science** from Government Polytechnic Bhuj (Graduated July 2023)
+- 🎓 **Diploma in Computer Science** from Government Polytechnic Bhuj (Graduated June 2026)
 - 💼 Building full-stack applications with **React**, **Node.js**, and **MongoDB**
 - 📚 Currently learning **DSA & competitive programming**
 - 🎯 Seeking internship or entry-level opportunities in Full Stack/Frontend development
